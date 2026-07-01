@@ -1,0 +1,102 @@
+canonical_identifier: bkk:krp/KR6i0311/v1
+canonical_location: https://kanripo.org/bkk/KR6i0311/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 金光明經玄義拾遺記會本
+  identifiers:
+    alt_id:
+    - X20n0356
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X20/X20n0356.xml
+    old_id: X20n0356
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0311_000.yaml, hash: 'sha256:3ae42a9ac9e8cf212a70fa28420e0baf7a9900ffa7f0a0b5994842500d9a8963'}
+  - {seq: 2, filename: KR6i0311_002.yaml, hash: 'sha256:9227dc31f61679b0c1e37fcae90918047ea7b2120016723b6214281f20b0ff68'}
+  - {seq: 3, filename: KR6i0311_003.yaml, hash: 'sha256:6e4fa615f9ca86cb172c9ef63609eb7829a1a7266d50c38050224d71b4db456a'}
+  - {seq: 4, filename: KR6i0311_004.yaml, hash: 'sha256:b2b57c2ebfe18eb811c17bb141e456fdd8d588fb4a6bf68ad94b05d36f5d20b0'}
+  - {seq: 5, filename: KR6i0311_005.yaml, hash: 'sha256:3d59bf3dbf86467ad9270e65aee862ede0fde88388893982f31db8ab3dedc417'}
+  - {seq: 6, filename: KR6i0311_006.yaml, hash: 'sha256:6c84796e5e6d2f1960ec1e7ba1572b86529e085a97fc05aeb8ab65e887065466'}
+  - {seq: 7, filename: KR6i0311_007.yaml, hash: 'sha256:b457d34e1c9b265695bc7ffd1bed7d1204308205dddcfb1065be47695cab20aa'}
+  markers:
+  - {seq: 2, role: markers, filename: assets/KR6i0311_002.markers.yaml, hash: 'sha256:f83a2691cb4ac413a48078840b637d049d3da41f82dcbadf7501a77eeff7f1aa'}
+  - {seq: 3, role: markers, filename: assets/KR6i0311_003.markers.yaml, hash: 'sha256:da82a12903e4fa31d7ad15a3113b47913b7d2f3573ed5c06596653974a2927b4'}
+  - {seq: 4, role: markers, filename: assets/KR6i0311_004.markers.yaml, hash: 'sha256:26ae03a214c20ba34b70eae8a5314591bc8b7dcf998935acc1d40ca960dcd48a'}
+  - {seq: 5, role: markers, filename: assets/KR6i0311_005.markers.yaml, hash: 'sha256:ec83a14b0b758e4c2c5793068b615ad4447d3d79128c26fa1b460dbfa8226c8d'}
+  - {seq: 6, role: markers, filename: assets/KR6i0311_006.markers.yaml, hash: 'sha256:c0cb66de5e351367b45788b11f563415743216bbe94a1193c57452a40a175653'}
+  - {seq: 7, role: markers, filename: assets/KR6i0311_007.markers.yaml, hash: 'sha256:4e043080e71684b1baa0ac11434f7724b725331fcb4422b97f2234676d037b04'}
+table_of_contents:
+- ref:
+    seq: 2
+    marker_id: KR6i0311_X_1a-juan-start
+    span:
+    - body
+    - 0
+    - 9361
+  label: 金光明經玄義拾遺記會本卷上之上
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0311_X_1b-juan-start
+    span:
+    - body
+    - 0
+    - 12490
+  label: 金光明經玄義拾遺記會本卷上之中
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0311_X_1c-juan-start
+    span:
+    - body
+    - 0
+    - 10808
+  label: 金光明經玄義拾遺記會本卷上之下
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0311_X_2a-juan-start
+    span:
+    - body
+    - 0
+    - 12299
+  label: 金光明經玄義拾遺記會本卷下之上
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0311_X_2b-juan-start
+    span:
+    - body
+    - 0
+    - 10803
+  label: 金光明經玄義拾遺記會本卷下之中
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0311_X_2c-juan-start
+    span:
+    - body
+    - 0
+    - 9946
+  label: 金光明經玄義拾遺記會本卷下之下
+  type: juan
+  level: 1
+hash: sha256:dccefe26a91ba2b6662b87e0a1ed46f8a377e305409aa237c509e91a2426783d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0311/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金光明經玄義拾遺記會本
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X20/X20n0356.xml
+    old_id: X20n0356
+hash: sha256:3ae42a9ac9e8cf212a70fa28420e0baf7a9900ffa7f0a0b5994842500d9a8963
