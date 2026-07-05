@@ -22,19 +22,20 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0311_000.yaml, hash: 'sha256:3ae42a9ac9e8cf212a70fa28420e0baf7a9900ffa7f0a0b5994842500d9a8963'}
-  - {seq: 2, filename: KR6i0311_002.yaml, hash: 'sha256:9227dc31f61679b0c1e37fcae90918047ea7b2120016723b6214281f20b0ff68'}
-  - {seq: 3, filename: KR6i0311_003.yaml, hash: 'sha256:6e4fa615f9ca86cb172c9ef63609eb7829a1a7266d50c38050224d71b4db456a'}
-  - {seq: 4, filename: KR6i0311_004.yaml, hash: 'sha256:b2b57c2ebfe18eb811c17bb141e456fdd8d588fb4a6bf68ad94b05d36f5d20b0'}
-  - {seq: 5, filename: KR6i0311_005.yaml, hash: 'sha256:3d59bf3dbf86467ad9270e65aee862ede0fde88388893982f31db8ab3dedc417'}
-  - {seq: 6, filename: KR6i0311_006.yaml, hash: 'sha256:6c84796e5e6d2f1960ec1e7ba1572b86529e085a97fc05aeb8ab65e887065466'}
-  - {seq: 7, filename: KR6i0311_007.yaml, hash: 'sha256:b457d34e1c9b265695bc7ffd1bed7d1204308205dddcfb1065be47695cab20aa'}
+  - {seq: 2, filename: KR6i0311_002.yaml, hash: 'sha256:844bb0f8044f7913b28a0d9740723267e8a87a5022a465bb397dae8be52abfa4'}
+  - {seq: 3, filename: KR6i0311_003.yaml, hash: 'sha256:2a159456d5263da72faf53314039e5787a8b53c403b670ccee2d35616b192032'}
+  - {seq: 4, filename: KR6i0311_004.yaml, hash: 'sha256:77af46f9cad8f89f683ce3f23023a21443168af982a28cf8f80acecfa02661cd'}
+  - {seq: 5, filename: KR6i0311_005.yaml, hash: 'sha256:d130cc805d45b0a53d7682f751548e7deba93282d0ae9968b51e09556d5fb6fb'}
+  - {seq: 6, filename: KR6i0311_006.yaml, hash: 'sha256:f788e44d2309ddec39a57a31c168c4123caade306a44986054083e70bcb78454'}
+  - {seq: 7, filename: KR6i0311_007.yaml, hash: 'sha256:220f6ffe682eece43d53fc66ac64d88b60f2c0475eeb84192d76d7020358d1c7'}
   markers:
-  - {seq: 2, role: markers, filename: assets/KR6i0311_002.markers.yaml, hash: 'sha256:f83a2691cb4ac413a48078840b637d049d3da41f82dcbadf7501a77eeff7f1aa'}
-  - {seq: 3, role: markers, filename: assets/KR6i0311_003.markers.yaml, hash: 'sha256:da82a12903e4fa31d7ad15a3113b47913b7d2f3573ed5c06596653974a2927b4'}
-  - {seq: 4, role: markers, filename: assets/KR6i0311_004.markers.yaml, hash: 'sha256:26ae03a214c20ba34b70eae8a5314591bc8b7dcf998935acc1d40ca960dcd48a'}
-  - {seq: 5, role: markers, filename: assets/KR6i0311_005.markers.yaml, hash: 'sha256:ec83a14b0b758e4c2c5793068b615ad4447d3d79128c26fa1b460dbfa8226c8d'}
-  - {seq: 6, role: markers, filename: assets/KR6i0311_006.markers.yaml, hash: 'sha256:c0cb66de5e351367b45788b11f563415743216bbe94a1193c57452a40a175653'}
-  - {seq: 7, role: markers, filename: assets/KR6i0311_007.markers.yaml, hash: 'sha256:4e043080e71684b1baa0ac11434f7724b725331fcb4422b97f2234676d037b04'}
+  - {seq: 0, role: markers, filename: assets/KR6i0311_000.markers.yaml, hash: 'sha256:0aaa85f73b0e4525b540c56ed4b6a0467925f3bc10e4d9a034b37a01333e0c3d'}
+  - {seq: 2, role: markers, filename: assets/KR6i0311_002.markers.yaml, hash: 'sha256:de939a4962c62a11333c0ea6b4fdb88f43ad4947d36c5ab941bf138d018048a1'}
+  - {seq: 3, role: markers, filename: assets/KR6i0311_003.markers.yaml, hash: 'sha256:e343a332f8aad5e5ee94e5d85efa98875a5ecc11a5eb177e7c5f963fbc367e8c'}
+  - {seq: 4, role: markers, filename: assets/KR6i0311_004.markers.yaml, hash: 'sha256:d647cfbe9872095307cc9187304457a59982e37a8101025b2524ddb3dfd250e5'}
+  - {seq: 5, role: markers, filename: assets/KR6i0311_005.markers.yaml, hash: 'sha256:749e203f27558178dc304e3bfe097d4597c28482710f57b883890f76e8abff53'}
+  - {seq: 6, role: markers, filename: assets/KR6i0311_006.markers.yaml, hash: 'sha256:81840ebd5f93dddce4e4e1ac481ef09e953b910180547bd08208a761bd305c63'}
+  - {seq: 7, role: markers, filename: assets/KR6i0311_007.markers.yaml, hash: 'sha256:d00dba9cf9ff8dfbb629b497762fb825045d808af8fc09a4caf1e7efaee8f276'}
 table_of_contents:
 - ref:
     seq: 2
@@ -96,7 +97,4 @@ table_of_contents:
   label: 金光明經玄義拾遺記會本卷下之下
   type: juan
   level: 1
-hash: sha256:dccefe26a91ba2b6662b87e0a1ed46f8a377e305409aa237c509e91a2426783d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:3169f786cd002f1438ea0e003a245e3f477259e314905fd5ddd75c2931959973
