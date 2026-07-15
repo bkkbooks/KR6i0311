@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0311/v1
 canonical_location: https://kanripo.org/bkk/KR6i0311/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 金光明經玄義拾遺記會本
   identifiers:
@@ -22,20 +22,20 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0311_000.yaml, hash: 'sha256:3ae42a9ac9e8cf212a70fa28420e0baf7a9900ffa7f0a0b5994842500d9a8963'}
-  - {seq: 2, filename: KR6i0311_002.yaml, hash: 'sha256:844bb0f8044f7913b28a0d9740723267e8a87a5022a465bb397dae8be52abfa4'}
-  - {seq: 3, filename: KR6i0311_003.yaml, hash: 'sha256:2a159456d5263da72faf53314039e5787a8b53c403b670ccee2d35616b192032'}
-  - {seq: 4, filename: KR6i0311_004.yaml, hash: 'sha256:77af46f9cad8f89f683ce3f23023a21443168af982a28cf8f80acecfa02661cd'}
-  - {seq: 5, filename: KR6i0311_005.yaml, hash: 'sha256:d130cc805d45b0a53d7682f751548e7deba93282d0ae9968b51e09556d5fb6fb'}
-  - {seq: 6, filename: KR6i0311_006.yaml, hash: 'sha256:f788e44d2309ddec39a57a31c168c4123caade306a44986054083e70bcb78454'}
-  - {seq: 7, filename: KR6i0311_007.yaml, hash: 'sha256:220f6ffe682eece43d53fc66ac64d88b60f2c0475eeb84192d76d7020358d1c7'}
+  - {seq: 2, filename: KR6i0311_002.yaml, hash: 'sha256:10c08f4bc51e2b1a5fc6014a8198837c945f7ecfca00a0a8632ff694acadec09'}
+  - {seq: 3, filename: KR6i0311_003.yaml, hash: 'sha256:c1fcf279d150ea635a33c5befc826c9fe0bf6b82ef9fb89633470e11416ec931'}
+  - {seq: 4, filename: KR6i0311_004.yaml, hash: 'sha256:a0cb7bbbd84419ac41a14c89e8c8a4586bbed144e7a6e54720d080ddb11945b2'}
+  - {seq: 5, filename: KR6i0311_005.yaml, hash: 'sha256:70cd88c9055ebc6b38bb563a2a45d469b3f45bfc5dafb05a4a1a537c07971291'}
+  - {seq: 6, filename: KR6i0311_006.yaml, hash: 'sha256:610e9519f28a976b10f4c00802b5e7e53dfb2dcaad4aad62e3be66725a762776'}
+  - {seq: 7, filename: KR6i0311_007.yaml, hash: 'sha256:8bcfc133cf5038920f5d646be3647d90d0e79e17c3520b449b7159fa515be9ae'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0311_000.markers.yaml, hash: 'sha256:0aaa85f73b0e4525b540c56ed4b6a0467925f3bc10e4d9a034b37a01333e0c3d'}
-  - {seq: 2, role: markers, filename: assets/KR6i0311_002.markers.yaml, hash: 'sha256:de939a4962c62a11333c0ea6b4fdb88f43ad4947d36c5ab941bf138d018048a1'}
-  - {seq: 3, role: markers, filename: assets/KR6i0311_003.markers.yaml, hash: 'sha256:e343a332f8aad5e5ee94e5d85efa98875a5ecc11a5eb177e7c5f963fbc367e8c'}
-  - {seq: 4, role: markers, filename: assets/KR6i0311_004.markers.yaml, hash: 'sha256:d647cfbe9872095307cc9187304457a59982e37a8101025b2524ddb3dfd250e5'}
-  - {seq: 5, role: markers, filename: assets/KR6i0311_005.markers.yaml, hash: 'sha256:749e203f27558178dc304e3bfe097d4597c28482710f57b883890f76e8abff53'}
-  - {seq: 6, role: markers, filename: assets/KR6i0311_006.markers.yaml, hash: 'sha256:81840ebd5f93dddce4e4e1ac481ef09e953b910180547bd08208a761bd305c63'}
-  - {seq: 7, role: markers, filename: assets/KR6i0311_007.markers.yaml, hash: 'sha256:d00dba9cf9ff8dfbb629b497762fb825045d808af8fc09a4caf1e7efaee8f276'}
+  - {seq: 2, role: markers, filename: assets/KR6i0311_002.markers.yaml, hash: 'sha256:f3816eecc1621c54e20d4e04b6fe40349c31a4421d67b853dfbcde7dac15d56d'}
+  - {seq: 3, role: markers, filename: assets/KR6i0311_003.markers.yaml, hash: 'sha256:e829c62a1b3b2fd185bd512ea4e6e6ea2bbf323746f79d3cbd3137e6195698b5'}
+  - {seq: 4, role: markers, filename: assets/KR6i0311_004.markers.yaml, hash: 'sha256:d4ca9b6263767a6a30a96f4488bbc4bb4d583e4ea87237568565cb7c256d283f'}
+  - {seq: 5, role: markers, filename: assets/KR6i0311_005.markers.yaml, hash: 'sha256:7e3266a640f4f5c7f2ab7942ad1b2bc313b17516590200af81b2dfb7a5ea07c8'}
+  - {seq: 6, role: markers, filename: assets/KR6i0311_006.markers.yaml, hash: 'sha256:2ccff2dda4f87c7330099519def16f04de52d1b8bb7001c71add581cbcfc2a98'}
+  - {seq: 7, role: markers, filename: assets/KR6i0311_007.markers.yaml, hash: 'sha256:fc8775b14ddc957c7426e4ea6072ed3aff7bbb57a8aaaefdb886337ddc5340e2'}
 table_of_contents:
 - ref:
     seq: 2
@@ -97,4 +97,7 @@ table_of_contents:
   label: 金光明經玄義拾遺記會本卷下之下
   type: juan
   level: 1
-hash: sha256:3169f786cd002f1438ea0e003a245e3f477259e314905fd5ddd75c2931959973
+hash: sha256:2e02a8c094e4fc83491f1ab02e31658081d34595fb2418fadac522b86708c4ae
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
