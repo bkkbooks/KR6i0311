@@ -27,72 +27,36 @@ assets:
   - {seq: 6, filename: KR6i0311_006-X.yaml, hash: 'sha256:f788e44d2309ddec39a57a31c168c4123caade306a44986054083e70bcb78454'}
   - {seq: 7, filename: KR6i0311_007-X.yaml, hash: 'sha256:220f6ffe682eece43d53fc66ac64d88b60f2c0475eeb84192d76d7020358d1c7'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6i0311_000-X.markers.yaml, hash: 'sha256:6cafee2c384e1af76246256dab59c29b28b78412245308e3d17f22a497436011'}
-  - {seq: 2, role: markers, filename: assets/KR6i0311_002-X.markers.yaml, hash: 'sha256:f697799fd209ccb9bf4c3ba62ea249f431b3b2f41d749740f5ebff955404ef10'}
-  - {seq: 3, role: markers, filename: assets/KR6i0311_003-X.markers.yaml, hash: 'sha256:7dd78eb828cd9eb09c76534822be43739bf7062175fe3ffc00c72d8789cf9292'}
-  - {seq: 4, role: markers, filename: assets/KR6i0311_004-X.markers.yaml, hash: 'sha256:75ed43b623e9091f91d982f7ddbae8cfcafcac3b032cba65f2c1f4408763e672'}
-  - {seq: 5, role: markers, filename: assets/KR6i0311_005-X.markers.yaml, hash: 'sha256:a50dd562bdcc9bbc137c782136cbac74e5377d9f3a80167e6dda86702233284e'}
-  - {seq: 6, role: markers, filename: assets/KR6i0311_006-X.markers.yaml, hash: 'sha256:816592c21bdada31b4a11c6ef5224ae4581ec505bb940f05baf4a0e9c8d27d78'}
-  - {seq: 7, role: markers, filename: assets/KR6i0311_007-X.markers.yaml, hash: 'sha256:447bf7f85ca360453786c2ddb5ff8f92f02c70e09b161db85ca59a7c1118d68c'}
+  - {seq: 0, role: markers, filename: assets/KR6i0311_000-X.markers.yaml, hash: 'sha256:fffc74a744d2965eef43bbc587b98ce3a5bcfea4530246b0317e4fdb6d2a1324'}
+  - {seq: 2, role: markers, filename: assets/KR6i0311_002-X.markers.yaml, hash: 'sha256:07212aae6ce73a813939c27f6ed688119f51313239ebdbc04d9f772e6ec1387b'}
+  - {seq: 3, role: markers, filename: assets/KR6i0311_003-X.markers.yaml, hash: 'sha256:340722b19a68ef454963d2e172d23f2d0bfbdc0c869c3add20ee2269530c17a7'}
+  - {seq: 4, role: markers, filename: assets/KR6i0311_004-X.markers.yaml, hash: 'sha256:e5fbf25bf842d228a08f2247e3844dec06c8d3fa5887e107a37d41ceec3d1a0d'}
+  - {seq: 5, role: markers, filename: assets/KR6i0311_005-X.markers.yaml, hash: 'sha256:27f3fed70b6d71053fece30c9c6caea5b27b7211fedf844021c70cc56ff3ef76'}
+  - {seq: 6, role: markers, filename: assets/KR6i0311_006-X.markers.yaml, hash: 'sha256:6268e2a52dea46e4cd67d10343e9ccf802249c6ecd8ac526b238aff83eade274'}
+  - {seq: 7, role: markers, filename: assets/KR6i0311_007-X.markers.yaml, hash: 'sha256:361e170f6b3dfaac519fdbd464b3a514e27b3146660dd1ac286be63fbb478917'}
 table_of_contents:
-- ref:
-    seq: 2
-    marker_id: KR6i0311_X_1a-juan-start
-    span:
-    - body
-    - 0
-    - 9361
+- ref: {seq: 2, marker_id: KR6i0311_X_1a-juan-start, span: [body, 0, 9361]}
   label: 金光明經玄義拾遺記會本卷上之上
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0311_X_1b-juan-start
-    span:
-    - body
-    - 0
-    - 12490
+- ref: {seq: 3, marker_id: KR6i0311_X_1b-juan-start, span: [body, 0, 12490]}
   label: 金光明經玄義拾遺記會本卷上之中
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6i0311_X_1c-juan-start
-    span:
-    - body
-    - 0
-    - 10808
+- ref: {seq: 4, marker_id: KR6i0311_X_1c-juan-start, span: [body, 0, 10808]}
   label: 金光明經玄義拾遺記會本卷上之下
   type: juan
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6i0311_X_2a-juan-start
-    span:
-    - body
-    - 0
-    - 12299
+- ref: {seq: 5, marker_id: KR6i0311_X_2a-juan-start, span: [body, 0, 12299]}
   label: 金光明經玄義拾遺記會本卷下之上
   type: juan
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6i0311_X_2b-juan-start
-    span:
-    - body
-    - 0
-    - 10803
+- ref: {seq: 6, marker_id: KR6i0311_X_2b-juan-start, span: [body, 0, 10803]}
   label: 金光明經玄義拾遺記會本卷下之中
   type: juan
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6i0311_X_2c-juan-start
-    span:
-    - body
-    - 0
-    - 9946
+- ref: {seq: 7, marker_id: KR6i0311_X_2c-juan-start, span: [body, 0, 9946]}
   label: 金光明經玄義拾遺記會本卷下之下
   type: juan
   level: 1
-hash: sha256:0096dd3e491466797ff0f20b6dee70f37ef1dabbf48e90677dcd4c931422c9ab
+hash: sha256:46892720836200eb0c1e0bf983ee4615158cf86f73ee7e4561c3df9d13df85a2
